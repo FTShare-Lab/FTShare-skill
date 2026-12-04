@@ -1151,6 +1151,26 @@
       "description": "按港股代码查询日/月/季/年 K 线。用户问港股 K 线、日 K / 月 K / 季 K / 年 K、00700 历史行情、港股开高低收、OHLC、成交量成交额、前复权不复权港股时使用。必填 trade_code、interval_unit、until_date；可选 since_date、adjust_kind、limit。"
     },
     {
+      "skill": "hk-market-announcements",
+      "route": "/api/v2/market/data/announcements/hk-market-announcements",
+      "doc_title": "港股公告列表",
+      "doc_url": "https://market.ft.tech/gateway/doc/p/tisql7mv",
+      "doc_md": "https://market.ft.tech/gateway/doc/pages/tisql7mv.md",
+      "tier": "基础版",
+      "category": "港股数据",
+      "description": "查询港股全量公告列表（hk_market_announcements，GET /api/v2/market/data/announcements/hk-market-announcements）。用户问港股公告、某只港股最近发了什么公告、按公告分类或标题关键词查港股公告、要港交所原文链接时使用。支持 --keyword、--category、--stock-code、--start-date/--end-date、分页与 --all。"
+    },
+    {
+      "skill": "hk-periodic-announcements",
+      "route": "/api/v2/market/data/announcements/hk-periodic-announcements",
+      "doc_title": "港股定期公告列表",
+      "doc_url": "https://market.ft.tech/gateway/doc/p/cek5eg8i",
+      "doc_md": "https://market.ft.tech/gateway/doc/pages/cek5eg8i.md",
+      "tier": "基础版",
+      "category": "港股数据",
+      "description": "查询港股定期公告列表，覆盖年报、中期/半年度报告与季报（hk_periodic_announcements，GET /api/v2/market/data/announcements/hk-periodic-announcements）。用户问某只港股的年报/中期报告/季报、要定期报告原文链接时使用。支持 --report-type、--keyword、--stock-code、--start-date/--end-date、分页与 --all。"
+    },
+    {
       "skill": "hsi-daily-weight",
       "route": "/api/v1/market/data/hk/hsi-daily-weight",
       "doc_title": "恒生指数每日权重",
@@ -1321,6 +1341,26 @@
       "description": "查询个股涨跌停事件 3 秒级时间线。可用参数：--symbol、--trade_date、--page、--page_size。接口：GET /api/v2/market/data/limit-event-timeline-3s。同义：打板。"
     },
     {
+      "skill": "limit-ladder-daily",
+      "route": "/api/v2/market/data/limit-ladder/daily",
+      "doc_title": "连板天梯明细",
+      "doc_url": "https://market.ft.tech/gateway/doc/p/a1ewki79",
+      "doc_md": "https://market.ft.tech/gateway/doc/pages/a1ewki79.md",
+      "tier": "基础版",
+      "category": "股票数据",
+      "description": "查询指定交易日的 A 股连板天梯明细（limit_ladder_daily，GET /api/v2/market/data/limit-ladder/daily）。用户问某日涨停梯队、连板股名单、封板/炸板明细、最高板股票、连板数排序、封单金额时使用。支持 --trade-date、--stock-code、--status、--include-st、--include-new、--sort、分页与 --all。"
+    },
+    {
+      "skill": "limit-ladder-summary",
+      "route": "/api/v2/market/data/limit-ladder/summary",
+      "doc_title": "连板天梯汇总",
+      "doc_url": "https://market.ft.tech/gateway/doc/p/cefvvhkh",
+      "doc_md": "https://market.ft.tech/gateway/doc/pages/cefvvhkh.md",
+      "tier": "基础版",
+      "category": "股票数据",
+      "description": "查询日期范围内每个已发布交易日的连板天梯汇总（limit_ladder_summary，GET /api/v2/market/data/limit-ladder/summary）。用户问某段时间的涨停家数、炸板率、最高板、各板位分布、一二三板晋级率、昨日涨停股今日表现时使用。支持 --start-date、--end-date；不分页。"
+    },
+    {
       "skill": "limit-list",
       "route": "/api/v1/market/data/limit-list",
       "doc_title": "涨跌停池",
@@ -1411,6 +1451,16 @@
       "description": "获取市场涨跌分布的日内分时序列。接口：GET /api/v2/market/data/market-distribution-intraday。"
     },
     {
+      "skill": "market-sentiment",
+      "route": "/api/v2/market/data/market-sentiment",
+      "doc_title": "市场情绪",
+      "doc_url": "https://market.ft.tech/gateway/doc/p/9g43i6ex",
+      "doc_md": "https://market.ft.tech/gateway/doc/pages/9g43i6ex.md",
+      "tier": "基础版",
+      "category": "股票数据",
+      "description": "查询指定交易日的市场情绪汇总（market_sentiment，GET /api/v2/market/data/market-sentiment）。用户问某日涨停/跌停家数、最高连板高度、板位分布、2 板/3 板/最高板晋级率、炸板率、昨日涨停/连板/炸板股今日平均涨跌幅时使用。支持 --trade-date；单日一条记录。"
+    },
+    {
       "skill": "member-build-process",
       "route": "/api/v2/market/data/member-build-process",
       "doc_title": "会员建仓过程",
@@ -1479,6 +1529,26 @@
       "tier": "免费版",
       "category": "股票数据",
       "description": "查询第 N 个交易日。Use when user asks for 前 N 个交易日、某日期对应的第 N 个交易日或交易日倒推。"
+    },
+    {
+      "skill": "parsed-industry-reports",
+      "route": "/api/v3/market/data/industry-reports",
+      "doc_title": "解析后行业研报",
+      "doc_url": "https://market.ft.tech/gateway/doc/p/gpmyqo4l",
+      "doc_md": "https://market.ft.tech/gateway/doc/pages/gpmyqo4l.md",
+      "tier": "进阶版",
+      "category": "大模型语料",
+      "description": "查询、预览与下载已解析入库的行业研报（industry_reports / industry_reports_preview / industry_reports_download，GET /api/v3/market/data/industry-reports 及 /preview、/download）。用户问某段时间的行业研报、某个申万行业的研报、行业研报摘要/正文预览、相关股票或要 ZIP 解析包时使用。支持 --start-date/--end-date、--sw-l1-code、--sw-l2-code、分页与 --all，以及 --preview、--download 配合 --download-url。"
+    },
+    {
+      "skill": "parsed-stock-reports",
+      "route": "/api/v3/market/data/stock-reports",
+      "doc_title": "解析后个股研报",
+      "doc_url": "https://market.ft.tech/gateway/doc/p/md67yfpo",
+      "doc_md": "https://market.ft.tech/gateway/doc/pages/md67yfpo.md",
+      "tier": "进阶版",
+      "category": "大模型语料",
+      "description": "查询、预览与下载已解析入库的 A 股个股研报（stock_reports / stock_reports_preview / stock_reports_download，GET /api/v3/market/data/stock-reports 及 /preview、/download）。用户问某段时间有哪些个股研报、某只股票的研报、研报摘要或正文预览、要研报 ZIP 解析包时使用。支持 --start-date/--end-date、--stock-code、--report-type、分页与 --all，以及 --preview、--download 配合 --download-url。"
     },
     {
       "skill": "periodic-reports",
