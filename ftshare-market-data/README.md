@@ -129,17 +129,17 @@ python run.py stock-ipos --all
 <!-- BEGIN: skills-table -->
 | 域 | 子技能数 | 代表子 skill |
 |---|---|---|
-| **股票数据** | 138 | `10jqk-board-list`、`abnormal-trading-details`、`abnormal-trading-overview`、`ashare-code-change`、`ashare-code-change-timeline`、`ashare-interactions`、`ashare-news-sentiment-factors`、`ashare-rating-factor-snapshot` 等 138 个 |
+| **股票数据** | 141 | `10jqk-board-list`、`abnormal-trading-details`、`abnormal-trading-overview`、`ashare-code-change`、`ashare-code-change-timeline`、`ashare-interactions`、`ashare-news-sentiment-factors`、`ashare-rating-factor-snapshot` 等 141 个 |
 | **ETF专题** | 17 | `etf-adjust-factor`、`etf-announcements`、`etf-candlesticks`、`etf-candlesticks-batch`、`etf-component-details`、`etf-components-all`、`etf-description-all`、`etf-minutes` 等 17 个 |
 | **债券专题** | 9 | `cb-lists`、`convertible-bond-candlesticks`、`convertible-bond-candlesticks-batch`、`convertible-bond-minutes`、`convertible-bond-realtime-day-kline`、`convertible-bond-realtime-minute-kline`、`convertible-bond-szse-directed-trades`、`convertible-bond-szse-matching-trades` 等 9 个 |
 | **公募基金** | 18 | `fund-asset-allocation-single-fund-paginated`、`fund-basicinfo-single-fund`、`fund-cal-return-single-fund-specific-period`、`fund-classification-single-fund`、`fund-company-list-paginated`、`fund-fee-single-fund-paginated`、`fund-holder-structure-single-fund`、`fund-index-tracking-funds` 等 18 个 |
 | **指数专题** | 16 | `global-index-daily-kline`、`index-candlesticks`、`index-candlesticks-batch`、`index-description-all`、`index-description-paginated`、`index-minutes`、`index-minutes-batch`、`index-realtime-day-kline` 等 16 个 |
 | **期货数据** | 20 | `eastmoney-futures-position`、`eastmoney-futures-strange`、`futures-base-data`、`futures-daily-kline`、`futures-dominant-mapping`、`futures-kline`、`futures-kline-batch`、`futures-limit` 等 20 个 |
 | **现货数据** | 2 | `bullion-price`、`sge-spot-description-all` |
-| **港股数据** | 2 | `hk-candlesticks`、`hsi-daily-weight` |
+| **港股数据** | 4 | `hk-candlesticks`、`hk-market-announcements`、`hk-periodic-announcements`、`hsi-daily-weight` |
 | **美股数据** | 2 | `eastmoney-us-stock-daily-ohlc`、`eastmoney-us-stock-list` |
 | **宏观经济** | 23 | `chinabond-yield-daily`、`economic-china-cpi-monthly`、`economic-china-credit-loans-monthly`、`economic-china-customs-trade-monthly`、`economic-china-fiscal-revenue-monthly`、`economic-china-fixed-asset-investment-monthly`、`economic-china-gdp-quarterly`、`economic-china-industrial-added-value-monthly` 等 23 个 |
-| **大模型语料** | 7 | `market-announcements`、`periodic-reports`、`semantic-search-news`、`shareholder-meeting`、`stock-announcements`、`stock-prospectuses`、`stock-reports` |
+| **大模型语料** | 9 | `market-announcements`、`parsed-industry-reports`、`parsed-stock-reports`、`periodic-reports`、`semantic-search-news`、`shareholder-meeting`、`stock-announcements`、`stock-prospectuses` 等 9 个 |
 <!-- END: skills-table -->
 
 ## 名称 → 代码映射

@@ -1,11 +1,11 @@
 # 子技能索引
 
 > 本文件由 `tools/index_skills.py --write` 生成，请勿手改。
-> 共 254 个子技能；「在线文档」为可直接抓取的 markdown 链接。
+> 共 261 个子技能；「在线文档」为可直接抓取的 markdown 链接。
 > 按需读取本文件做路由，日常对话不必加载；文件较大，建议按分组或关键词检索，
 > 精简清单用 `python run.py --index`（名称 + 触发场景）。
 
-## 股票数据（138）
+## 股票数据（141）
 
 | 子技能 | 接口 | 路由 | 触发场景 | 套餐 | 在线文档 |
 |---|---|---|---|---|---|
@@ -45,6 +45,8 @@
 | `intraday-auction-volume` | 单标的连续竞价成交量 | `/api/v1/market/data/intraday-auction-volume/symbol` | 查询单只标的的连续竞价成交量/成交额占比分时序列（按分钟）。不传 --trade-date 返回当日实时，传入历史日期返回当日分时；必填 … | 免费版 | [单标的连续竞价成交量](https://market.ft.tech/gateway/doc/pages/bskofshl.md) |
 | `kline-pattern-annotations` | K线形态标注 | `/api/v3/market/data/kline-pattern-annotations` | 查询指定快照日的 K 线形态识别标注，包含形态名、窗口区间、方向、状态、置信度和识别理由。接口：GET /api/v3/market/da… | 进阶版 | [K线形态标注](https://market.ft.tech/gateway/doc/pages/l31zj3q1.md) |
 | `limit-event-timeline` | 涨跌停事件时间线 | `/api/v2/market/data/limit-event-timeline-3s` | 查询个股涨跌停事件 3 秒级时间线。可用参数：--symbol、--trade_date、--page、--page_size。接口：GE… | 基础版 | [涨跌停事件时间线](https://market.ft.tech/gateway/doc/pages/wykygobl.md) |
+| `limit-ladder-daily` | 连板天梯明细 | `/api/v2/market/data/limit-ladder/daily` | 查询指定交易日的 A 股连板天梯明细（limit_ladder_daily，GET /api/v2/market/data/limit-l… | 基础版 | [连板天梯明细](https://market.ft.tech/gateway/doc/pages/a1ewki79.md) |
+| `limit-ladder-summary` | 连板天梯汇总 | `/api/v2/market/data/limit-ladder/summary` | 查询日期范围内每个已发布交易日的连板天梯汇总（limit_ladder_summary，GET /api/v2/market/data/l… | 基础版 | [连板天梯汇总](https://market.ft.tech/gateway/doc/pages/cefvvhkh.md) |
 | `limit-list` | 涨跌停池 | `/api/v1/market/data/limit-list` | 统一查询涨停、跌停或炸板股票池。可用参数：--limit_type、--trade_date。接口：GET /api/v1/market/… | 免费版 | [涨跌停池](https://market.ft.tech/gateway/doc/pages/qt0y1loe.md) |
 | `limit-up-briefs` | 涨停简报 | `/api/v3/market/data/limit-up-reports/briefs` | 查询指定交易日全部涨停简报，每条为一段 Markdown 文本；成功时 `data.items` 为简报列表，元素含 `security_… | 进阶版 | [涨停简报](https://market.ft.tech/gateway/doc/pages/ycngxjlu.md) |
 | `limit-up-public-report` | 涨停对外归因报告 | `/api/v3/market/data/limit-up-reports/public-report` | 查询指定标的的对外涨停归因报告，成功时 `data.text` 为报告 Markdown 原文。可用参数：--date、--securit… | 进阶版 | [涨停对外归因报告](https://market.ft.tech/gateway/doc/pages/thz9lvyg.md) |
@@ -53,6 +55,7 @@
 | `major-contract-summary` | 重大合同汇总 | `/api/v1/market/data/corporate/contract/summary` | 近一年A股个股重大合同汇总排名（market.ft.tech）。用户问重大合同排行榜、哪些公司签合同最多/金额最大、合同总额排名时使用。 | 免费版 | [重大合同汇总](https://market.ft.tech/gateway/doc/pages/5sahxrk6.md) |
 | `margin-trading-details` | 融资融券明细 | `/api/v1/market/data/margin-trading-details` | 获取融资融券明细。当用户需要获取 A 股融资融券明细列表（按交易日快照），支持单日、区间或标的过滤查询，或了解融资融券明细时使用。同义：两… | 免费版 | [融资融券明细](https://market.ft.tech/gateway/doc/pages/sx26v1nk.md) |
 | `market-distribution-intraday` | 市场涨跌分布分时 | `/api/v2/market/data/market-distribution-intraday` | 获取市场涨跌分布的日内分时序列。接口：GET /api/v2/market/data/market-distribution-intrad… | 基础版 | [市场涨跌分布分时](https://market.ft.tech/gateway/doc/pages/c8hl03ku.md) |
+| `market-sentiment` | 市场情绪 | `/api/v2/market/data/market-sentiment` | 查询指定交易日的市场情绪汇总（market_sentiment，GET /api/v2/market/data/market-sentim… | 基础版 | [市场情绪](https://market.ft.tech/gateway/doc/pages/9g43i6ex.md) |
 | `namechange` | 股票曾用名 | `/api/v1/market/data/namechange` | 查询 A 股股票曾用名。用户问股票曾用名、历史名称、改名记录、之前叫什么、原名称、股票改名、600848 曾用名、自仪股份改名时使用。参数… | 免费版 | [股票曾用名](https://market.ft.tech/gateway/doc/pages/hcone123.md) |
 | `news-reaction-snapshot` | 消息量价共振 | `/api/v3/market/data/news-reaction-snapshot` | 查询指定 A 股的新闻市场反应快照（消息量价共振）。用户询问个股消息面与量价的共振、新闻反应方向或阶段时使用。 | 进阶版 | [消息量价共振](https://market.ft.tech/gateway/doc/pages/96o5mbkw.md) |
 | `northbound` | 北向资金交易 | `/api/v1/market/data/northbound` | 查询北向资金交易数据。当用户需要查询指定交易日北向资金（沪股通、深股通）交易汇总数据，或了解北向资金交易数据时使用。同义：陆股通。 | 免费版 | [北向资金交易](https://market.ft.tech/gateway/doc/pages/q89f0uwz.md) |
@@ -260,11 +263,13 @@
 | `bullion-price` | 贵金属价格 | `/api/v1/market/data/bullion/price` | 查询指定标的的贵金属行情（日期 + 值），按 `start_date`/`end_date` 区间分页返回。接口：GET /api/v1/… | 免费版 | [贵金属价格](https://market.ft.tech/gateway/doc/pages/sl79u72x.md) |
 | `sge-spot-description-all` | 上金所现货品种 | `/api/v1/market/data/sge-spot-description-all` | 查询上海黄金交易所（SGE）现货/延期品种主档全量列表（sge_spot_description_all，GET /api/v1/mark… | 免费版 | [上金所现货品种](https://market.ft.tech/gateway/doc/pages/jzxudwbp.md) |
 
-## 港股数据（2）
+## 港股数据（4）
 
 | 子技能 | 接口 | 路由 | 触发场景 | 套餐 | 在线文档 |
 |---|---|---|---|---|---|
 | `hk-candlesticks` | 港股K线 | `/api/v2/market/data/hk/hk-candlesticks` | 按港股代码查询日/月/季/年 K 线。用户问港股 K 线、日 K / 月 K / 季 K / 年 K、00700 历史行情、港股开高低收、… | 基础版 | [港股K线](https://market.ft.tech/gateway/doc/pages/k4v3vd8x.md) |
+| `hk-market-announcements` | 港股公告列表 | `/api/v2/market/data/announcements/hk-market-announcements` | 查询港股全量公告列表（hk_market_announcements，GET /api/v2/market/data/announceme… | 基础版 | [港股公告列表](https://market.ft.tech/gateway/doc/pages/tisql7mv.md) |
+| `hk-periodic-announcements` | 港股定期公告列表 | `/api/v2/market/data/announcements/hk-periodic-announcements` | 查询港股定期公告列表，覆盖年报、中期/半年度报告与季报（hk_periodic_announcements，GET /api/v2/mar… | 基础版 | [港股定期公告列表](https://market.ft.tech/gateway/doc/pages/cek5eg8i.md) |
 | `hsi-daily-weight` | 恒生指数每日权重 | `/api/v1/market/data/hk/hsi-daily-weight` | 查询恒生系列指数成份股权重（HSI 恒生指数 / HSCEI 国企指数 / HSAIT 等）。按交易日 + 指数/股票过滤（交易日必填）。… | 免费版 | [恒生指数每日权重](https://market.ft.tech/gateway/doc/pages/99ty9ak0.md) |
 
 ## 美股数据（2）
@@ -302,11 +307,13 @@
 | `wallstreetcn-financial-calendar` | 华尔街见闻财经日历 | `/api/v1/market/data/finance/financial-calendar/wallstreetcn` | 查询华尔街见闻（wallstreetcn）财经日历，按日期范围返回该区间内的经济事件。可用参数：--start_date、--end_da… | 免费版 | [华尔街见闻财经日历](https://market.ft.tech/gateway/doc/pages/jvg7kkmv.md) |
 | `wz-index-daily` | 温州民间融资综合利率指数日度 | `/api/v1/market/data/wz-index-daily` | 按日期范围查询温州民间融资综合利率指数及分项利率。可用参数：--start_date、--end_date、--page、--page_s… | 免费版 | [温州民间融资综合利率指数日度](https://market.ft.tech/gateway/doc/pages/e4w9tgm2.md) |
 
-## 大模型语料（7）
+## 大模型语料（9）
 
 | 子技能 | 接口 | 路由 | 触发场景 | 套餐 | 在线文档 |
 |---|---|---|---|---|---|
 | `market-announcements` | 全市场公告列表 | `/api/v2/market/data/announcements/market-announcements` | 查询全市场上市公司公告列表，或按 url_hash 下载公告原文 PDF（market_v2_announcements_market_a… | 免费版 | [全市场公告列表](https://market.ft.tech/gateway/doc/pages/3eyc3hn0.md) |
+| `parsed-industry-reports` | 解析后行业研报 | `/api/v3/market/data/industry-reports` | 查询、预览与下载已解析入库的行业研报（industry_reports / industry_reports_preview / indu… | 进阶版 | [解析后行业研报](https://market.ft.tech/gateway/doc/pages/gpmyqo4l.md) |
+| `parsed-stock-reports` | 解析后个股研报 | `/api/v3/market/data/stock-reports` | 查询、预览与下载已解析入库的 A 股个股研报（stock_reports / stock_reports_preview / stock_… | 进阶版 | [解析后个股研报](https://market.ft.tech/gateway/doc/pages/md67yfpo.md) |
 | `periodic-reports` | 定期报告列表 | `/api/v2/market/data/announcements/periodic-reports` | 查询上市公司定期报告（年报/半年报/一季报/三季报）列表，或按 url_hash 下载报告原文 PDF（market_v2_announc… | 免费版 | [定期报告列表](https://market.ft.tech/gateway/doc/pages/6ktm9ygz.md) |
 | `semantic-search-news` | 新闻语义搜索 | `/api/v3/market/data/semantic-search-news` | 语义搜索新闻（market.ft.tech）。用户问语义搜新闻、按关键词搜新闻、搜索相关新闻时使用。数据仅支持当年、最近半个月。 | 进阶版 | [新闻语义搜索](https://market.ft.tech/gateway/doc/pages/kwjie41c.md) |
 | `shareholder-meeting` | 股东大会 | `/api/v1/market/data/corporate/meeting` | 查询A股上市公司股东大会信息（market.ft.tech）。用户问股东大会、股东会议、股权登记日、投票日期、会议提案时使用。 | 免费版 | [股东大会](https://market.ft.tech/gateway/doc/pages/df11taap.md) |
